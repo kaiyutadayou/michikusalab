@@ -4,6 +4,8 @@
 
 公開URL：https://kaiyutadayou.github.io/michikusalab/
 
+代表・甲斐優太公式サイト：https://kaiyutadayou.github.io/kaiyuta/
+
 ## ページ構成
 
 - `index.html`：ホーム
