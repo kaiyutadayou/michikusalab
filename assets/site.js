@@ -29,7 +29,7 @@
         </a>
         <div class="event-card__body">
           <div class="event-card__topline">
-            <span class="event-card__label">${escapeHtml(event.categoryLabel || "イベント")}</span>
+            <span class="event-card__label">${escapeHtml(event.status === "today" ? "本日開催" : (event.categoryLabel || "イベント"))}</span>
             <time datetime="${escapeHtml(event.date || "")}">${escapeHtml(event.dateLabel || "")}</time>
           </div>
           <h3>${escapeHtml(event.title)}</h3>
@@ -56,7 +56,7 @@
     });
   }
 
-  const upcoming = events.filter((event) => event.status === "upcoming").sort(byDateAsc);
+  const upcoming = events.filter((event) => event.status === "upcoming" || event.status === "today").sort(byDateAsc);
   const past = events.filter((event) => event.status === "past").sort(byDateDesc);
 
   renderList('[data-event-list="upcoming"]', upcoming, {

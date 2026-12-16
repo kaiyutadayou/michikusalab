@@ -225,3 +225,51 @@ h1 .marker{background:linear-gradient(transparent 62%,rgba(242,201,76,.55) 62%);
 @media (prefers-reduced-motion:reduce){
   *,*::before,*::after{scroll-behavior:auto!important;transition:none!important}
 }
+
+/* Layout stability: keep Japanese phrases and controls from breaking awkwardly. */
+html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
+body{overflow-x:clip}
+.phrase{display:inline-block}
+h1{font-size:clamp(38px,4.6vw,62px);line-height:1.48;letter-spacing:.025em}
+.section-head h2,.page-hero h1,.about-teaser h2{font-size:clamp(32px,3.4vw,46px);line-height:1.5}
+.brand{min-width:0}
+.brand>span{min-width:0}
+.brand small{white-space:nowrap}
+.menu-button{flex:0 0 auto;white-space:nowrap;line-height:1.3}
+.event-card__topline{align-items:flex-start;flex-wrap:wrap}
+.event-card__label{flex:0 0 auto;white-space:nowrap;line-height:1.5}
+.event-card__topline time{flex:1 1 180px;text-align:right;line-height:1.6}
+.event-card h3{font-size:24px;line-height:1.5}
+.event-card--featured h3{font-size:clamp(30px,3vw,40px)}
+.cta h2{font-size:clamp(30px,3.4vw,42px);line-height:1.55}
+.profile-card h2{font-size:clamp(28px,3vw,36px);line-height:1.5}
+@media (max-width:920px){
+  h1{font-size:clamp(36px,7vw,52px)}
+}
+@media (max-width:720px){
+  .nav-wrap{min-height:66px}
+  .brand{gap:9px}
+  .brand img{width:44px;height:44px}
+  .brand strong{font-size:17px;white-space:nowrap}
+  .brand small{font-size:9px;letter-spacing:.1em}
+  .menu-button{padding:8px 13px;font-size:14px}
+  .nav{top:72px}
+  .hero{padding:42px 0 58px}
+  h1{font-size:clamp(31px,9.2vw,42px);line-height:1.52;margin:14px 0 20px}
+  .hero-copy{font-size:16px}
+  .button{min-height:48px;padding:9px 18px;font-size:15px;white-space:nowrap}
+  .section-head h2,.page-hero h1,.about-teaser h2{font-size:clamp(27px,7.6vw,36px)}
+  .event-card__body{padding:21px}
+  .event-card h3{font-size:23px}
+  .event-card--featured h3{font-size:29px}
+  .event-card__topline{font-size:13px}
+  .event-card__topline time{flex-basis:150px}
+  .cta h2{font-size:clamp(27px,7.4vw,34px)}
+  .activity-card h3,.value-card h3,.timeline-item h3{font-size:22px}
+}
+@media (max-width:420px){
+  .brand small{display:none}
+  .brand strong{font-size:18px}
+  .hero-actions .button{flex:1 1 150px}
+  .event-card__topline time{text-align:left;flex-basis:100%}
+}
