@@ -1,5 +1,12 @@
 (() => {
-  const events = Array.isArray(window.MICHIKUSA_EVENTS) ? [...window.MICHIKUSA_EVENTS] : [];
+  const todayJst = new Intl.DateTimeFormat("en-CA", {
+    timeZone: "Asia/Tokyo", year: "numeric", month: "2-digit", day: "2-digit"
+  }).format(new Date());
+  const events = (Array.isArray(window.MICHIKUSA_EVENTS) ? window.MICHIKUSA_EVENTS : []).map((event) => {
+    if (!/^\d{4}-\d{2}-\d{2}$/.test(event.date || "")) return event;
+    const status = event.date === todayJst ? "today" : (event.date > todayJst ? "upcoming" : "past");
+    return { ...event, status };
+  });
   const profileUrl = "https://www.instagram.com/michikusa_lab.miyazaki/";
   const fallbackImage = "assets/images/michikusa-lab-icon.jpg";
 
