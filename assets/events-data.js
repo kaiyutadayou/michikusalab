@@ -14,12 +14,12 @@ window.MICHIKUSA_EVENTS = [
     dateLabel: "2026年12月27日（日）13:10〜16:00",
     categories: ["creative"],
     categoryLabel: "手づくり",
-    summary: "クリスマスの余韻を楽しみながら、来年にも飾れるリースをゆっくり作ります。年齢を問わず、学生さんの参加も歓迎です。",
+    summary: "緑の濃淡に金と銀のきらきらを巻き、好きな色のリボンを結んでリースを作ります。全年齢対象で、学生さんの参加も歓迎です。",
     venue: "宮崎市中央公民館",
     fee: "無料",
-    image: "assets/images/events/2026-12-27-mole-wreath.jpg",
-    imageAlt: "モールリース作成会の告知画像",
-    instagram: "https://www.instagram.com/p/DgmtW-oyhaY/"
+    image: "assets/images/events/2026-12-27-mole-wreath-2.jpg",
+    imageAlt: "赤いリボンを結んだモールリース",
+    instagram: "https://www.instagram.com/p/DhC3HWRSMyN/"
   },
   {
     id: "2026-11-tea",
