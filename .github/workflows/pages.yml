@@ -29,7 +29,7 @@ jobs:
       - name: Prepare static site
         run: |
           mkdir -p _site
-          cp index.html home.html news.html events.html past-events.html about.html .nojekyll _site/
+          cp index.html home.html news.html  articles.html events.html past-events.html about.html .nojekyll _site/
           cp -R assets _site/
 
       - name: Upload GitHub Pages artifact
