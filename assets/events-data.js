@@ -11,7 +11,7 @@ window.MICHIKUSA_EVENTS = [
     status: "upcoming",
     title: "モールリース作成会",
     date: "2026-12-27",
-    dateLabel: "2026年12月27日（日）11:10〜16:00",
+    dateLabel: "2026年12月27日（日）13:10〜16:00",
     categories: ["creative"],
     categoryLabel: "手づくり",
     summary: "クリスマスの余韻を楽しみながら、来年にも飾れるリースをゆっくり作ります。年齢を問わず、学生さんの参加も歓迎です。",
