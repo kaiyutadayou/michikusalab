@@ -22,6 +22,20 @@ window.MICHIKUSA_EVENTS = [
     instagram: "https://www.instagram.com/p/DhC3HWRSMyN/"
   },
   {
+    id: "2026-11-26-kyuho-lecture",
+    status: "past",
+    title: "宮崎市立久峰中学校・PTAと教員向け講演会",
+    date: "2026-11-26",
+    dateLabel: "2026年11月26日",
+    categories: ["talk", "dialogue"],
+    categoryLabel: "講演",
+    summary: "PTAと教員の皆さんに向けた講演会にお招きいただきました。子どもとの接し方や学校への行きづらさを、家庭だけで、学校だけで抱え込まなくてよいように、地域の中でゆるやかにつながり合える場の大切さをお話ししました。",
+    venue: "宮崎市立久峰中学校",
+    image: "assets/images/events/2026-11-26-kyuho-lecture.jpg",
+    imageAlt: "宮崎市立久峰中学校の校門前の表示",
+    instagram: "https://www.instagram.com/p/DhIIkfeyU5b/"
+  },
+  {
     id: "2026-11-tea",
     status: "past",
     title: "お茶作成会",
