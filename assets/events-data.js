@@ -22,6 +22,20 @@ window.MICHIKUSA_EVENTS = [
     instagram: "https://www.instagram.com/p/DhC3HWRSMyN/"
   },
   {
+    id: "2026-12-20-miyazaki-connect",
+    status: "past",
+    title: "第7回Miyazaki CONNECTに参加しました",
+    date: "2026-12-20",
+    dateLabel: "2026年12月20日（日）13:00〜16:00",
+    categories: ["dialogue"],
+    categoryLabel: "参加報告",
+    summary: "宮崎大学・地域連携サークルBridgeによる「Miyazaki CONNECT ―学生と社会人が語る会―」に参加しました。第7回のテーマは「自分らしさの見つけ方」編で、キーワードは「人との出会い」でした。自分らしさは、人との出会いの中で少しずつ見えてくるものでもあるのかもしれません。",
+    venue: "宮崎大学木花キャンパス教育学部講義棟L105教室",
+    image: "assets/images/events/2026-12-20-miyazaki-connect.jpg",
+    imageAlt: "第7回Miyazaki CONNECTのチラシ",
+    instagram: "https://www.instagram.com/p/DhK0fhPEmSa/"
+  },
+  {
     id: "2026-11-26-kyuho-lecture",
     status: "past",
     title: "宮崎市立久峰中学校・PTAと教員向け講演会",
