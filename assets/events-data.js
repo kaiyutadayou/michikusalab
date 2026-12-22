@@ -7,6 +7,21 @@
 */
 window.MICHIKUSA_EVENTS = [
   {
+    id: "2027-01-11-ai-literacy",
+    status: "upcoming",
+    title: "AIリテラシー基礎講座",
+    date: "2027-01-11",
+    dateLabel: "2027年1月11日（月）13:30〜16:00（13:00受付開始）",
+    categories: ["dialogue"],
+    categoryLabel: "講座",
+    summary: "AIの選び方や使い方、主要ツールの使い分けを、初心者の方にも分かりやすく紹介します。普段AIを使っている方には、最新の研究から気をつけたいこともお話しします。全年齢対象で、学生さんの参加も歓迎です。スマートフォン（できればタブレットかノートPC）をお持ちください。",
+    venue: "宮崎市中央公民館（小研修室）",
+    fee: "基本無料",
+    image: "assets/images/events/2027-01-11-ai-workshop.jpg",
+    imageAlt: "AIリテラシー基礎講座の告知画像",
+    instagram: "https://www.instagram.com/p/DhPvx8uyAM6/"
+  },
+  {
     id: "2026-12-27-mole-wreath",
     status: "upcoming",
     title: "モールリース作成会",
@@ -20,34 +35,6 @@ window.MICHIKUSA_EVENTS = [
     image: "assets/images/events/2026-12-27-mole-wreath-2.jpg",
     imageAlt: "赤いリボンを結んだモールリース",
     instagram: "https://www.instagram.com/p/DhC3HWRSMyN/"
-  },
-  {
-    id: "2026-12-20-miyazaki-connect",
-    status: "past",
-    title: "第7回Miyazaki CONNECTに参加しました",
-    date: "2026-12-20",
-    dateLabel: "2026年12月20日（日）13:00〜16:00",
-    categories: ["dialogue"],
-    categoryLabel: "参加報告",
-    summary: "宮崎大学・地域連携サークルBridgeによる「Miyazaki CONNECT ―学生と社会人が語る会―」に参加しました。第7回のテーマは「自分らしさの見つけ方」編で、キーワードは「人との出会い」でした。自分らしさは、人との出会いの中で少しずつ見えてくるものでもあるのかもしれません。",
-    venue: "宮崎大学木花キャンパス教育学部講義棟L105教室",
-    image: "assets/images/events/2026-12-20-miyazaki-connect.jpg",
-    imageAlt: "第7回Miyazaki CONNECTのチラシ",
-    instagram: "https://www.instagram.com/p/DhK0fhPEmSa/"
-  },
-  {
-    id: "2026-11-26-kyuho-lecture",
-    status: "past",
-    title: "宮崎市立久峰中学校・PTAと教員向け講演会",
-    date: "2026-11-26",
-    dateLabel: "2026年11月26日",
-    categories: ["talk", "dialogue"],
-    categoryLabel: "講演",
-    summary: "PTAと教員の皆さんに向けた講演会にお招きいただきました。子どもとの接し方や学校への行きづらさを、家庭だけで、学校だけで抱え込まなくてよいように、地域の中でゆるやかにつながり合える場の大切さをお話ししました。",
-    venue: "宮崎市立久峰中学校",
-    image: "assets/images/events/2026-11-26-kyuho-lecture.jpg",
-    imageAlt: "宮崎市立久峰中学校の校門前の表示",
-    instagram: "https://www.instagram.com/p/DhIIkfeyU5b/"
   },
   {
     id: "2026-11-tea",
@@ -87,19 +74,6 @@ window.MICHIKUSA_EVENTS = [
     image: "assets/images/events/2026-10-25-button-accessory.jpg",
     imageAlt: "ボタンアクセサリーのワークショップの様子",
     instagram: "https://www.instagram.com/p/De6jAbFGTM_/"
-  },
-  {
-    id: "2026-10-akae-lecture",
-    status: "past",
-    title: "赤江東中学校・家庭教育学級",
-    date: "2026-10-17",
-    dateLabel: "2026年10月",
-    categories: ["talk", "dialogue"],
-    categoryLabel: "講演",
-    summary: "特別講師としてお話ししました。保護者の方だけでなく子どもたちも参加してくれて、親子で耳を傾け合う時間になりました。",
-    image: "assets/images/events/2026-10-akae-lecture.jpg",
-    imageAlt: "赤江東中学校での家庭教育学級の様子",
-    instagram: "https://www.instagram.com/p/Den7yogkQBb/"
   },
   {
     id: "2026-10-17-board-game",
@@ -256,19 +230,6 @@ window.MICHIKUSA_EVENTS = [
     image: "assets/images/events/2026-05-23-philosophy.jpg",
     imageAlt: "哲学対話の様子",
     instagram: "https://www.instagram.com/p/DYt7AtIkc8R/"
-  },
-  {
-    id: "2026-05-education-bar",
-    status: "past",
-    title: "hutte「教育バー」",
-    date: "2026-05-23",
-    dateLabel: "2026年5月",
-    categories: ["talk", "dialogue"],
-    categoryLabel: "登壇",
-    summary: "パネリストとして参加し、遠回りを選ぶ生き方や、「不登校」という言葉の言い換えについて話しました。",
-    image: "assets/images/events/2026-05-education-bar.jpg",
-    imageAlt: "教育バーに登壇した様子",
-    instagram: "https://www.instagram.com/p/DYrWeYOkcff/"
   },
   {
     id: "2026-04-12-timeline",
