@@ -7,6 +7,21 @@
 */
 window.MICHIKUSA_EVENTS = [
   {
+    id: "2027-02-07-ai-app",
+    status: "upcoming",
+    title: "AIアプリ開発講座",
+    date: "2027-02-07",
+    dateLabel: "2027年2月7日（日）15:30〜18:00",
+    categories: ["dialogue"],
+    categoryLabel: "講座",
+    summary: "超初心者向けの講座です。AIと対話しながら、仕事や勉強などで使う小さなアプリやツールを作ります。初めてで少し心配な方も、気軽にご参加ください。定員は30名で、お申し込みはInstagram投稿の画像内の申込コードからお願いします。",
+    venue: "宮崎市中央公民館（宮崎駅から徒歩5分）",
+    fee: "無料",
+    image: "assets/images/events/2027-02-07-ai-app.jpg",
+    imageAlt: "AIアプリ開発講座の告知画像",
+    instagram: "https://www.instagram.com/p/DhSSGTqS3Kk/"
+  },
+  {
     id: "2027-01-11-ai-literacy",
     status: "upcoming",
     title: "AIリテラシー基礎講座",
