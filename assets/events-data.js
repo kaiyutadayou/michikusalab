@@ -24,6 +24,22 @@ window.MICHIKUSA_EVENTS = [
     applyUrl: "https://docs.google.com/forms/d/e/1FAIpQLSdZEwpthBW8Wp_mOxf-PBDudigMOTIYbNZpSpBcy29rvK-38Q/viewform"
   },
   {
+    id: "2027-01-31-calendar",
+    status: "upcoming",
+    title: "オリジナルカレンダー作成イベント",
+    date: "2027-01-31",
+    dateLabel: "2027年1月31日（日）13:10〜16:00",
+    categories: ["creative"],
+    categoryLabel: "手づくり",
+    summary: "毎日目に入るカレンダーを、自分の手で作る時間です。完成を急がず、手を動かしながら自分のペースで形にしていきます。定員は30名までで、可能なら筆記用具をお持ちください。お申し込みは下の申込フォームからお願いします。",
+    venue: "宮崎市中央公民館・和室",
+    fee: "基本無料",
+    image: "assets/images/events/2027-01-31-calendar.jpg",
+    imageAlt: "オリジナルカレンダー作成イベントの告知画像",
+    instagram: "https://www.instagram.com/p/Dhh5VJWRMd9/",
+    applyUrl: "https://docs.google.com/forms/d/e/1FAIpQLSeIkyhZqw7BmkJ5VMbkKNu2mvrsU7i69SK_L0a7bPhbY-983A/viewform"
+  },
+  {
     id: "2027-01-11-ai-literacy",
     status: "upcoming",
     title: "AIリテラシー基礎講座",
