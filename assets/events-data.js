@@ -4,6 +4,7 @@
 
   image を省略すると道草ラボのアイコン、
   instagram を省略すると公式アカウントへのリンクが自動で入ります。
+  applyUrl を入れると申込フォームのボタンが表示され、開催日を過ぎると自動で消えます。
 */
 window.MICHIKUSA_EVENTS = [
   {
@@ -14,12 +15,13 @@ window.MICHIKUSA_EVENTS = [
     dateLabel: "2027年2月7日（日）15:30〜18:00",
     categories: ["dialogue"],
     categoryLabel: "講座",
-    summary: "超初心者向けの講座です。AIと対話しながら、仕事や勉強などで使う小さなアプリやツールを作ります。初めてで少し心配な方も、気軽にご参加ください。定員は30名で、お申し込みはInstagram投稿の画像内の申込コードからお願いします。",
+    summary: "超初心者向けの講座です。AIと対話しながら、仕事や勉強などで使う小さなアプリやツールを作ります。初めてで少し心配な方も、気軽にご参加ください。定員は30名で、お申し込みは下の申込フォームからお願いします。",
     venue: "宮崎市中央公民館（宮崎駅から徒歩5分）",
     fee: "無料",
     image: "assets/images/events/2027-02-07-ai-app.jpg",
     imageAlt: "AIアプリ開発講座の告知画像",
-    instagram: "https://www.instagram.com/p/DhSSGTqS3Kk/"
+    instagram: "https://www.instagram.com/p/DhSSGTqS3Kk/",
+    applyUrl: "https://docs.google.com/forms/d/e/1FAIpQLSdZEwpthBW8Wp_mOxf-PBDudigMOTIYbNZpSpBcy29rvK-38Q/viewform"
   },
   {
     id: "2027-01-11-ai-literacy",
@@ -34,7 +36,8 @@ window.MICHIKUSA_EVENTS = [
     fee: "基本無料",
     image: "assets/images/events/2027-01-11-ai-workshop.jpg",
     imageAlt: "AIリテラシー基礎講座の告知画像",
-    instagram: "https://www.instagram.com/p/DhPvx8uyAM6/"
+    instagram: "https://www.instagram.com/p/DhPvx8uyAM6/",
+    applyUrl: "https://docs.google.com/forms/d/e/1FAIpQLScc3UzN2Z3TuLTC0PpVMrqOP1yw_wXmhFkr2prv4Tx6L8jrVw/viewform"
   },
   {
     id: "2026-12-27-mole-wreath",

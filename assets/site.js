@@ -42,10 +42,13 @@
           <h3>${escapeHtml(event.title)}</h3>
           ${options.hideMeta ? "" : `<p class="event-card__meta">${escapeHtml(meta)}</p>`}
           <p>${escapeHtml(event.summary || "")}</p>
-          <a class="instagram-link" href="${escapeHtml(instagram)}" target="_blank" rel="noopener">
-            <span class="instagram-link__mark" aria-hidden="true"></span>
-            Instagramで見る
-          </a>
+          <div class="event-card__actions">
+            ${event.applyUrl && event.status !== "past" ? `<a class="apply-link" href="${escapeHtml(event.applyUrl)}" target="_blank" rel="noopener">申込フォーム</a>` : ""}
+            <a class="instagram-link" href="${escapeHtml(instagram)}" target="_blank" rel="noopener">
+              <span class="instagram-link__mark" aria-hidden="true"></span>
+              Instagramで見る
+            </a>
+          </div>
         </div>
       </article>`;
   }

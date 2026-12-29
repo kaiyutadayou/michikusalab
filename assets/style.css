@@ -115,7 +115,10 @@ h1 .marker{background:linear-gradient(transparent 62%,rgba(242,201,76,.55) 62%);
 .event-card h3{font-size:1.38rem;margin:14px 0 8px}
 .event-card p{margin:0 0 14px;color:#55604f}
 .event-card__meta{font-size:.9rem;color:var(--muted)!important}
-.instagram-link{display:inline-flex;align-items:center;gap:9px;margin-top:auto;padding-top:8px;color:var(--olive-deep);font-weight:800;text-decoration:none}
+.event-card__actions{display:flex;flex-wrap:wrap;align-items:center;gap:10px 18px;margin-top:auto;padding-top:10px}
+.apply-link{display:inline-flex;align-items:center;min-height:42px;padding:8px 20px;border-radius:999px;background:var(--olive);color:#fff;font-weight:800;text-decoration:none}
+.apply-link:hover{background:var(--olive-deep)}
+.instagram-link{display:inline-flex;align-items:center;gap:9px;color:var(--olive-deep);font-weight:800;text-decoration:none}
 .instagram-link:hover{text-decoration:underline;text-underline-offset:4px}
 .instagram-link__mark{position:relative;width:21px;height:21px;border:2px solid #b85c70;border-radius:6px;flex:0 0 auto}
 .instagram-link__mark::before{content:"";position:absolute;inset:4px;border:2px solid #d98a4b;border-radius:50%}
